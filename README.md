@@ -389,3 +389,9 @@ The calculator and this methodology document were produced for public advocacy p
 The underlying Kemp (2025) study is the only peer-reviewed economic analysis specific to skateparks;
 all other estimates involve extrapolation, proxy data, or analogy by facility type.
 Each pillar's badge and each assumption's tag are shown within the calculator interface.
+
+## License
+
+© 2026 Post Millennium Renaissance. All rights reserved. Patent documents and third-party images are not covered.
+
+Code, data, studies and images by others stay with their owners, under their own licenses. See [LICENSE](LICENSE).
